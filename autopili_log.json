@@ -1,0 +1,202 @@
+[
+  {
+    "timestamp": "2027-01-01T21:37:35.868015",
+    "prompt": "Write a Python function to reverse a linked list",
+    "category": "code",
+    "confidence": 0.5,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 17.17,
+    "reward": 0.6567,
+    "response_length": 500
+  },
+  {
+    "timestamp": "2027-01-01T21:37:44.367013",
+    "prompt": "Debug this code: for i in range(10) print(i)",
+    "category": "code",
+    "confidence": 1.0,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 8.5,
+    "reward": 0.83,
+    "response_length": 1226
+  },
+  {
+    "timestamp": "2027-01-01T21:37:50.289625",
+    "prompt": "Implement a binary search algorithm in Python",
+    "category": "code",
+    "confidence": 1.0,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 5.92,
+    "reward": 0.8815,
+    "response_length": 898
+  },
+  {
+    "timestamp": "2027-01-01T21:38:04.487417",
+    "prompt": "What is the difference between a list and a tuple in Python?",
+    "category": "factual",
+    "confidence": 0.75,
+    "selected_model": "qwen2.5-coder:1.5b",
+    "latency_seconds": 14.2,
+    "reward": 0.716,
+    "response_length": 2079
+  },
+  {
+    "timestamp": "2027-01-01T21:38:19.046723",
+    "prompt": "Write a class for a stack data structure",
+    "category": "code",
+    "confidence": 0.5,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 14.56,
+    "reward": 0.7088,
+    "response_length": 1567
+  },
+  {
+    "timestamp": "2027-01-01T21:38:21.702845",
+    "prompt": "Write a short poem about the ocean at sunset",
+    "category": "creative",
+    "confidence": 1.0,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 2.66,
+    "reward": 0.9469,
+    "response_length": 413
+  },
+  {
+    "timestamp": "2027-01-01T21:39:15.353765",
+    "prompt": "Create a story about a robot learning to paint",
+    "category": "creative",
+    "confidence": 1.0,
+    "selected_model": "batiai/gemma4-e2b:q4",
+    "latency_seconds": 53.65,
+    "reward": 0.4,
+    "response_length": 5010
+  },
+  {
+    "timestamp": "2027-01-01T21:39:36.554445",
+    "prompt": "Imagine a dialogue between the sun and the moon",
+    "category": "creative",
+    "confidence": 1.0,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 21.2,
+    "reward": 0.576,
+    "response_length": 2135
+  },
+  {
+    "timestamp": "2027-01-01T21:39:37.270325",
+    "prompt": "Compose a haiku about programming",
+    "category": "code",
+    "confidence": 0.5,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 0.72,
+    "reward": 0.7437,
+    "response_length": 79
+  },
+  {
+    "timestamp": "2027-01-01T21:39:46.774104",
+    "prompt": "Describe a fantasy world where gravity works backwards",
+    "category": "creative",
+    "confidence": 1.0,
+    "selected_model": "qwen2.5-coder:1.5b",
+    "latency_seconds": 9.5,
+    "reward": 0.8099,
+    "response_length": 1238
+  },
+  {
+    "timestamp": "2027-01-01T21:40:14.840268",
+    "prompt": "Calculate the derivative of x^3 + 2x^2 - 5x + 3",
+    "category": "math",
+    "confidence": 1.0,
+    "selected_model": "batiai/gemma4-e2b:q4",
+    "latency_seconds": 28.07,
+    "reward": 0.4387,
+    "response_length": 643
+  },
+  {
+    "timestamp": "2027-01-01T21:40:33.744366",
+    "prompt": "What is the probability of rolling two sixes in a row?",
+    "category": "math",
+    "confidence": 0.5,
+    "selected_model": "batiai/gemma4-e2b:q4",
+    "latency_seconds": 18.9,
+    "reward": 0.6219,
+    "response_length": 585
+  },
+  {
+    "timestamp": "2027-01-01T21:40:43.877543",
+    "prompt": "Solve: 3x + 7 = 22",
+    "category": "math",
+    "confidence": 1.0,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 10.13,
+    "reward": 0.7973,
+    "response_length": 253
+  },
+  {
+    "timestamp": "2027-01-01T21:40:53.970183",
+    "prompt": "Explain the formula for compound interest",
+    "category": "math",
+    "confidence": 0.5,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 10.09,
+    "reward": 0.7982,
+    "response_length": 1087
+  },
+  {
+    "timestamp": "2027-01-01T21:41:14.698397",
+    "prompt": "What is the integral of sin(x) dx?",
+    "category": "math",
+    "confidence": 0.5,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 20.72,
+    "reward": 0.5855,
+    "response_length": 1235
+  },
+  {
+    "timestamp": "2027-01-01T21:41:22.756983",
+    "prompt": "What is photosynthesis and how does it work?",
+    "category": "factual",
+    "confidence": 1.0,
+    "selected_model": "qwen2.5-coder:1.5b",
+    "latency_seconds": 8.06,
+    "reward": 0.8388,
+    "response_length": 720
+  },
+  {
+    "timestamp": "2027-01-01T21:41:30.980040",
+    "prompt": "Explain the difference between TCP and UDP",
+    "category": "factual",
+    "confidence": 1.0,
+    "selected_model": "qwen2.5-coder:1.5b",
+    "latency_seconds": 8.22,
+    "reward": 0.8356,
+    "response_length": 2861
+  },
+  {
+    "timestamp": "2027-01-01T21:41:35.577971",
+    "prompt": "How does a refrigerator work?",
+    "category": "factual",
+    "confidence": 1.0,
+    "selected_model": "qwen2.5-coder:1.5b",
+    "latency_seconds": 4.6,
+    "reward": 0.908,
+    "response_length": 1527
+  },
+  {
+    "timestamp": "2027-01-01T21:41:37.488829",
+    "prompt": "What caused World War I?",
+    "category": "factual",
+    "confidence": 0.0,
+    "selected_model": "qwen2.5-coder:1.5b",
+    "latency_seconds": 1.91,
+    "reward": 0.9618,
+    "response_length": 528
+  },
+  {
+    "timestamp": "2027-01-01T21:42:07.215061",
+    "prompt": "Describe how the immune system fights viruses",
+    "category": "creative",
+    "confidence": 0.5,
+    "selected_model": "llama3.2:3b",
+    "latency_seconds": 29.72,
+    "reward": 0.4056,
+    "response_length": 2802
+  }
+]

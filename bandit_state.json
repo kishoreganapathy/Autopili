@@ -1,0 +1,41 @@
+{
+  "models": [
+    "batiai/gemma4-e2b:q4",
+    "llama3.2:3b",
+    "qwen2.5-coder:1.5b"
+  ],
+  "categories": [
+    "code",
+    "creative",
+    "math",
+    "factual"
+  ],
+  "alpha": {
+    "batiai/gemma4-e2b:q4|code": 1.0,
+    "batiai/gemma4-e2b:q4|creative": 1.0,
+    "batiai/gemma4-e2b:q4|math": 2.0,
+    "batiai/gemma4-e2b:q4|factual": 1.0,
+    "llama3.2:3b|code": 6.0,
+    "llama3.2:3b|creative": 3.0,
+    "llama3.2:3b|math": 4.0,
+    "llama3.2:3b|factual": 1.0,
+    "qwen2.5-coder:1.5b|code": 1.0,
+    "qwen2.5-coder:1.5b|creative": 2.0,
+    "qwen2.5-coder:1.5b|math": 1.0,
+    "qwen2.5-coder:1.5b|factual": 6.0
+  },
+  "beta": {
+    "batiai/gemma4-e2b:q4|code": 1.0,
+    "batiai/gemma4-e2b:q4|creative": 2.0,
+    "batiai/gemma4-e2b:q4|math": 2.0,
+    "batiai/gemma4-e2b:q4|factual": 1.0,
+    "llama3.2:3b|code": 1.0,
+    "llama3.2:3b|creative": 2.0,
+    "llama3.2:3b|math": 1.0,
+    "llama3.2:3b|factual": 1.0,
+    "qwen2.5-coder:1.5b|code": 1.0,
+    "qwen2.5-coder:1.5b|creative": 1.0,
+    "qwen2.5-coder:1.5b|math": 1.0,
+    "qwen2.5-coder:1.5b|factual": 1.0
+  }
+}
